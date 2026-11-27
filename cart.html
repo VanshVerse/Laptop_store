@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Store - Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Laptop Store Logo">
+            <h2>Laptop Store</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Shopping Cart</h1>
+
+        <div id="cartItems"></div>
+        <h2 id="cartTotal">Total: ₹0</h2>
+
+        <section class="order-section">
+            <h2>Place Demo Order</h2>
+
+            <form id="orderForm">
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" required>
+
+                <label for="customerEmail">Email</label>
+                <input type="email" id="customerEmail" required>
+
+                <label for="customerAddress">Address</label>
+                <textarea id="customerAddress" required></textarea>
+
+                <button type="submit">Place Demo Order</button>
+            </form>
+
+            <p id="orderMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Laptop Store. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
